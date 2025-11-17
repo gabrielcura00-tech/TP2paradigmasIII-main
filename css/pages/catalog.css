@@ -446,3 +446,58 @@
 .color_cambio{
     color: #FFF
 }
+
+/* Estilos para el carrusel de productos */
+.product-carousel {
+    margin: 20px 0;
+}
+
+.product-carousel .product-card {
+    margin: 0 10px;
+    padding: 15px;
+}
+
+/* Flechas del carrusel */
+.slick-prev, .slick-next {
+    z-index: 10;
+    width: 40px;
+    height: 40px;
+    background: rgba(0,0,0,0.7);
+    border-radius: 50%;
+}
+
+.slick-prev { left: -45px; }
+.slick-next { right: -45px; }
+
+.slick-prev:hover, .slick-next:hover {
+    background: rgba(0,0,0,0.9);
+}
+
+.slick-prev:before, .slick-next:before {
+    color: white;
+    font-size: 20px;
+}
+
+/* Puntos indicadores */
+.slick-dots {
+    bottom: -40px;
+}
+
+.slick-dots li button:before {
+    font-size: 12px;
+    color: #333;
+}
+
+.slick-dots li.slick-active button:before {
+    color: #007bff;
+}
+
+/* Asegurar que los productos en carrusel se vean bien */
+.product-carousel .product-card {
+    transform: scale(0.95);
+    transition: transform 0.3s ease;
+}
+
+.product-carousel .product-card:hover {
+    transform: scale(1);
+}
