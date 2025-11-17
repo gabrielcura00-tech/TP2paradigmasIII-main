@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es" data-page="product">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Producto - Telas y Bordados</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/components/header.css">
+    <link rel="stylesheet" href="../css/components/footer.css">
+    <link rel="stylesheet" href="../css/pages/product.css">
+</head>
+<body>
+    <div class="loading-screen" id="loadingScreen">
+        <div class="spinner"></div>
+        <p>Cargando producto...</p>
+    </div>
+
+    <header class="main-header" id="mainHeader"></header>
+
+    <main class="product-main">
+        <div class="container">
+            <nav class="breadcrumb">
+                <a href="../index.html">Inicio</a> / 
+                <a href="catalogo.html">Catálogo</a> / 
+                <span id="productBreadcrumb">Cargando...</span>
+            </nav>
+
+            <div id="productDetail">
+                <!-- El detalle del producto se carga dinámicamente -->
+            </div>
+
+            <section class="related-products">
+                <h2>Productos Relacionados</h2>
+                <div class="products-grid" id="relatedProducts">
+                    <!-- Los productos relacionados se cargan dinámicamente -->
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="main-footer" id="mainFooter"></footer>
+
+    <script src="../js/utils/helpers.js"></script>
+    <script src="../js/utils/validators.js"></script>
+    <script src="../js/modules/navigation.js"></script>
+    <script src="../js/modules/cart.js"></script>
+    <!--<script src="js/modules/favorites.js"></script>-->
+    <!--<script src="js/modules/product-view.js"></script>-->
+    <script src="../js/api.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>

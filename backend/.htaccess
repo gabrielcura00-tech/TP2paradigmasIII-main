@@ -1,0 +1,6 @@
+RewriteEngine On
+
+# Redirigir todas las requests a api.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ api.php [QSA,L]

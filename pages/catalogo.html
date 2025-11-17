@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es" data-page="catalog">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo - Telas y Bordados</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/components/header.css">
+    <link rel="stylesheet" href="../css/components/footer.css">
+    <link rel="stylesheet" href="../css/components/product-grid.css">
+    <link rel="stylesheet" href="../css/pages/catalog.css">
+</head>
+<body>
+    <div class="loading-screen" id="loadingScreen">
+        <div class="spinner"></div>
+        <p>Cargando catálogo...</p>
+    </div>
+
+    <header class="main-header" id="mainHeader"></header>
+
+    <main class="catalog-main">
+        <div class="container">
+            <div class="catalog-header">
+                <div>
+                    <h1>Nuestro Catálogo Completo</h1>
+                    <p>Todos nuestros productos organizados por categoría</p>
+                </div>
+            </div>
+
+            <div class="catalog-products" id="catalogProducts">
+                <!-- Los productos se cargan dinámicamente por categoría -->
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer" id="mainFooter"></footer>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/utils/helpers.js"></script>
+    <script src="../js/utils/validators.js"></script>
+    <script src="../js/modules/navigation.js"></script>
+    <script src="../js/modules/cart.js"></script>
+    <!--<script src="js/modules/favorites.js"></script>-->
+    <!--<script src="js/modules/product-view.js"></script>-->
+    <script src="../js/main.js"></script>
+</body>
+</html>

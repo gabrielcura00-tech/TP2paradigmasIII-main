@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es" data-page="home">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Telas y Bordados - Inicio</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/components/header.css">
+    <link rel="stylesheet" href="css/components/footer.css">
+    <link rel="stylesheet" href="css/components/product-grid.css">
+    <link rel="stylesheet" href="css/pages/home.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="loading-screen" id="loadingScreen">
+        <div class="spinner"></div>
+        <p>Cargando artesanías...</p>
+    </div>
+
+    <header class="main-header" id="mainHeader">
+        <!-- Cargado dinámicamente -->
+    </header>
+
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-background">
+                <div class="floating-elements">
+                    <div class="floating-element element-1">🎀</div>
+                    <div class="floating-element element-2">🧵</div>
+                    <div class="floating-element element-3">📌</div>
+                    <div class="floating-element element-4">✨</div>
+                </div>
+            </div>
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        <span class="title-line">Artesanías en</span>
+                        <span class="title-line highlight">Telas y Bordados</span>
+                    </h1>
+                    <p class="hero-subtitle color_cambio">Productos únicos hechos a mano con amor, tradición y dedicación artesanal</p>
+                    <div class="hero-actions">
+                        <a href="pages/catalogo.html" class="btn btn-primary pulse">
+                            <span>Explorar Colección</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </a>
+                        <a href="#featured" class="btn btn-secondary color_cambio">
+                            Ver Destacados
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="product-showcase">
+                        <div class="showcase-item item-1">
+                            <div class="product-preview">👜</div>
+                        </div>
+                        <div class="showcase-item item-2">
+                            <div class="product-preview">👛</div>
+                        </div>
+                        <div class="showcase-item item-3">
+                            <div class="product-preview">🎀</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features">
+            <div class="container">
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🚚</div>
+                        <h3>Envío Gratis</h3>
+                        <p>En compras mayores a $2,000</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🛡️</div>
+                        <h3>Garantía</h3>
+                        <p>6 meses de garantía de calidad</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎁</div>
+                        <h3>Productos Únicos</h3>
+                        <p>Hechos a mano y exclusivos</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">💝</div>
+                        <h3>Regalos Especiales</h3>
+                        <p>Empaque especial para regalos</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section class="featured-products" id="featured">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Productos Destacados</h2>
+                    <p>Descubre nuestras piezas más populares</p>
+                </div>
+                <div class="products-grid" id="featuredProducts">
+                    <!-- Los productos se cargan dinámicamente -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter">
+            <div class="container">
+                <div class="newsletter-content">
+                    <h2>Únete a Nuestra Comunidad</h2>
+                    <p class="color_cambio">Recibe descuentos exclusivos y novedades de nuevos productos</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="tu@email.com" required>
+                        <button type="submit" class="btn btn-primary">
+                            Suscribirse
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer" id="mainFooter">
+        <!-- Cargado dinámicamente -->
+    </footer>
+
+    <script src="js/utils/helpers.js"></script>
+    <script src="js/utils/validators.js"></script>
+    <script src="js/modules/navigation.js"></script>
+    <script src="js/modules/cart.js"></script>
+    <!--<script src="js/modules/favorites.js"></script>-->
+    <!--<script src="js/modules/product-view.js"></script>-->
+    <script src="js/api.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

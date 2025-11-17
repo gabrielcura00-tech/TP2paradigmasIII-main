@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es" data-page="checkout">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito - Telas y Bordados</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/components/header.css">
+    <link rel="stylesheet" href="../css/components/footer.css">
+    <link rel="stylesheet" href="../css/components/forms.css">
+    <link rel="stylesheet" href="../css/pages/checkout.css">
+</head>
+<body>
+    <header class="main-header" id="mainHeader"></header>
+
+    <main class="checkout-main">
+        <div class="container">
+            <div class="checkout-steps">
+                <div class="step active">
+                    <div class="step-number">1</div>
+                    <div class="step-label">Carrito</div>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-label">Información</div>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-label">Pago</div>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-label">Confirmación</div>
+                </div>
+            </div>
+
+            <div class="checkout-container">
+                <div class="checkout-forms">
+                    <div data-cart-container>
+                        <!-- El carrito se carga dinámicamente -->
+                    </div>
+                </div>
+
+                <div data-checkout-summary>
+                    <!-- El resumen se carga dinámicamente -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer" id="mainFooter"></footer>
+
+    <script src="../js/utils/helpers.js"></script>
+    <script src="../js/utils/validators.js"></script>
+    <script src="../js/modules/navigation.js"></script>
+    <script src="../js/modules/cart.js"></script>
+    <!--<script src="js/modules/favorites.js"></script>-->
+    <!--<script src="js/modules/product-view.js"></script>-->
+    <script src="../js/api.js"></script>
+    <script src="../js/main.js"></script>
+    
+
+    <script>
+        // Script específico para la página de carrito
+        document.addEventListener('DOMContentLoaded', function() {
+            if (window.app && window.app.modules.cart) {
+                const cart = window.app.modules.cart;
+                
+                // Renderizar el carrito
+                cart.renderCart();
+                
+                // Si el carrito está vacío, ocultar el resumen
+                if (cart.isEmpty()) {
+                    const summary = document.querySelector('[data-checkout-summary]');
+                    if (summary) {
+                        summary.style.display = 'none';
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>

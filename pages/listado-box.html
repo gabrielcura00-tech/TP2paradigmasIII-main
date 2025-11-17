@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es" data-page="catalog">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vista Cuadrícula - Telas y Bordados</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/components/header.css">
+    <link rel="stylesheet" href="../css/components/footer.css">
+    <link rel="stylesheet" href="../css/components/product-grid.css">
+    <link rel="stylesheet" href="../css/pages/catalog.css">
+</head>
+<body>
+    <header class="main-header" id="mainHeader"></header>
+
+    <main class="catalog-main">
+        <div class="container">
+            <div class="catalog-header">
+                <h1>Vista Cuadrícula</h1>
+                <div class="view-options">
+                    <a href="listado-box.html" class="view-btn active">Vista Cuadrícula</a>
+                    <a href="listado-tabla.html" class="view-btn">Vista Tabla</a>
+                </div>
+            </div>
+
+            <div class="products-container">
+                <div class="products-header">
+                    <div class="results-count" data-results-count>
+                        Cargando productos...
+                    </div>
+                </div>
+
+                <div class="products-grid grid-3-col" id="catalogProducts">
+                    <!-- Los productos se cargan dinámicamente -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer" id="mainFooter"></footer>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/utils/helpers.js"></script>
+    <script src="../js/utils/validators.js"></script>
+    <script src="../js/modules/navigation.js"></script>
+    <script src="../js/modules/cart.js"></script>
+    <!--<script src="js/modules/favorites.js"></script>-->
+    <!--<script src="js/modules/product-view.js"></script>-->
+    <script src="../js/main.js"></script>
+</body>
+</html>
